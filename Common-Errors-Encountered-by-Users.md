@@ -1,0 +1,3 @@
+`NoMethodError: undefined method 'name' for nil:NilClass`
+
+This happens when the user's authorization is not found by the credentials they provide. An authorization is found using the profile name and email address of the google account. If either the email or profile name of the person changes from when they created the account, they will get this error. Names can be changed from a simple query in the database in the Profile table. You can find the details for connecting to the postgres database in the Heroku app. To browse and query the database, use [pgweb](https://github.com/sosedoff/pgweb).
