@@ -9,3 +9,5 @@
 - When in admin view and you're editing someone's timesheet, it redirects you to your timesheet after you click save. It should redirect you to their timesheet for a better user experience.
 
 - Add more padding to the bottom of the dashboard page below the `Print Timesheet` button.
+
+- Wrap pages into a `"container"` div to make zooming in/out look better.
