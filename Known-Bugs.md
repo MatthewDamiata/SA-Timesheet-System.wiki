@@ -6,5 +6,6 @@
 
 - When selecting a date range, if the user has clocked in on a certain day near the end of the day, even if the day falls in that range, it won't find that day. I suspect this has something to do with the datetime time-zone when selecting from the DB.
 
+- Sometimes when you select a different user to be a manager for an organization and hit save, the ordering is messed up. Once refreshed, the ordering and managers are correct though.
 
 
