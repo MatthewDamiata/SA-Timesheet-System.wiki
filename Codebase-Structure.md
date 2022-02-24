@@ -3,4 +3,4 @@ The codebase is structured by the typical Ruby on Rails MVC convention. Inside t
 
 
 **Logistics**
-The website is configured with Google OAuth and hosted by Heroku. The Google OAuth keys are exported to the Heroku dyno. We currently pay for the Hobby plan and use a Postgres database.
+The website is configured with Google OAuth and hosted by Heroku. The Google OAuth keys are exported to the Heroku dyno. We currently pay for the Hobby plan and use a Postgres database. The OAuth app is maintained by the sysadmin@binghamtonsa.org account. The Heroku dyno is maintained by the sysadmin@binghamtonsa.org account.
