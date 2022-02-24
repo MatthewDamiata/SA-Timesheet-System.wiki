@@ -3,7 +3,9 @@ The codebase is structured by the typical Ruby on Rails MVC convention. Inside t
 
 
 **Logistics**
+
 The website is configured with Google OAuth and hosted by Heroku. The Google OAuth keys are exported to the Heroku dyno. We currently pay for the Hobby plan and use a Postgres database. The OAuth app is maintained by the sysadmin@binghamtonsa.org account. The Heroku dyno is maintained by the sysadmin@binghamtonsa.org account.
 
 **Viewing the Database**
+
 If you want to see the raw DB tables, you can fetch the DB credentials from Heroku. Then, using [pgweb](https://github.com/sosedoff/pgweb), locally run a program on localhost:8081 that interacts with the prod database.
