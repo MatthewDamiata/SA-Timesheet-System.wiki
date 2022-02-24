@@ -7,3 +7,5 @@
 - Can get rid of the `0 - None` organization and just allow that field to be NULL.
 
 - When in admin view and you're editing someone's timesheet, it redirects you to your timesheet after you click save. It should redirect you to their timesheet for a better user experience.
+
+- Add more padding to the bottom of the dashboard page below the `Print Timesheet` button.
