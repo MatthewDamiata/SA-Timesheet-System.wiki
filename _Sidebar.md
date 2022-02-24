@@ -1,1 +1,0 @@
-https://time.binghamtonsa.org
